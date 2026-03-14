@@ -1,0 +1,209 @@
+@import url("https://fonts.googleapis.com/css2?family=Public+Sans:wght@300;400;800&display=swap");
+@import "variaveis.css";
+@import "reset.css";
+
+/*CABEÇALHO*/
+
+.cabecalho {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 25px 0;
+  max-width: 1170px;
+  margin: 0 auto;
+  flex-wrap: wrap;
+  scroll-behavior: smooth;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  text-transform: uppercase;
+  color: var(--escuro);
+  font-weight: 800;
+}
+
+.logo__imagem {
+  width: 100px;
+}
+
+.logo__titulo {
+  transition: var(--transition);
+  margin-left: 7px;
+  font-size: 17px;
+}
+
+.logo:hover .logo__titulo {
+  color: var(--verde);
+}
+
+.navegacao__menu {
+  display: flex;
+}
+
+.navegacao__item {
+  margin: 10px;
+}
+
+.navegacao__menu a {
+  padding: 15px;
+  transition: var(--transition);
+}
+
+.navegacao__menu a:hover {
+  background-color: var(--verde);
+  color: var(--branco);
+}
+
+/* CABEÇALHO */
+
+/* PAINEL */
+
+.hero .hero__slides {
+  position: relative;
+  height: 700px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.hero .hero__slides .hero__slide {
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center;
+  min-width: 100%;
+  height: 100%;
+  position: absolute;
+  z-index: -1;
+  filter: brightness(70%);
+  opacity: 0;
+  transition: 0.5s ease-in-out;
+  font-size: 20px;
+}
+
+.hero .hero__slides .hero__slide.hero__slide--1 {
+  background-image: url("../imagens/painel1.jpg");
+}
+
+.hero .hero__slides .hero__slide.hero__slide--2 {
+  background-image: url("../imagens/painel2.jpg");
+}
+
+.hero .hero__slides .hero__slide.hero__slide--3 {
+  background-image: url("../imagens/painel3.jpg");
+}
+
+.hero .hero__slides .hero__slide.ativo {
+  opacity: 1;
+}
+
+.hero .hero__slides .hero__titulo {
+  color: var(--branco);
+  text-transform: uppercase;
+  font-size: calc(1em + 1vw);
+}
+
+.hero .hero__slides .hero__seta {
+  background: url(../imagens/seta.png) no-repeat center;
+  background-size: contain;
+  width: 50px;
+  height: 50px;
+  position: absolute;
+  text-indent: 100%; /* serve pra desaparecer o texto */
+  overflow: hidden; /* serve pra desaparecer o texto */
+}
+
+.hero .hero__slides .hero__seta.desabilitado {
+  opacity: 0.5;
+  cursor: auto;
+}
+
+.hero .hero__slides .hero__seta--voltar {
+  left: 20px;
+  transform: rotateY(180deg); /* vira a imagem da seta */
+}
+
+.hero .hero__slides .hero__seta--avancar {
+  right: 20px;
+}
+
+/* PAINEL */
+
+/* QUEM SOMOS */
+
+.quem-somos {
+  background-color: var(--azul);
+}
+
+.quem-somos .quem-somos__conteudo {
+  display: flex;
+  align-items: center;
+  padding: 0 10%;
+}
+
+.quem-somos .quem-somos__conteudo .quem-somos__informacoes {
+  width: 40%;
+}
+
+.quem-somos .quem-somos__imagem {
+  width: 60%;
+}
+
+.quem-somos .quem-somos__conteudo .quem-somos__informacoes .quem-somos__titulo {
+  font-size: 50px;
+  margin-bottom: 20px;
+  color: var(--verde);
+}
+
+.quem-somos .quem-somos__conteudo .quem-somos__informacoes .quem-somos__texto {
+  font-size: 20px;
+  line-height: 1.5;
+  color: var(--branco);
+  font-weight: 400;
+}
+
+/* QUEM SOMOS */
+
+/* RODAPÉ */
+
+.rodape {
+  padding: 80px 0 20px 0;
+}
+
+.rodape .rodape__navegacao {
+  max-width: 1170px;
+  margin: 0 auto;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.rodape .rodape__redes {
+  display: flex;
+}
+
+.rodape .rodape__redes a {
+  display: flex;
+  justify-content: center;
+  margin: 0 10px;
+  border: 2px solid var(--escuro);
+  padding: 15px;
+  width: 65px;
+  border-radius: 50%;
+  transition: var(--transition);
+  font-size: 30px;
+}
+
+.rodape .rodape__redes a:hover {
+  background-color: var(--verde);
+}
+
+.rodape .rodape__copyright {
+  margin-top: 70px;
+  text-align: center;
+}
+
+/* RODAPÉ */
+
+@import "responsivo.css";

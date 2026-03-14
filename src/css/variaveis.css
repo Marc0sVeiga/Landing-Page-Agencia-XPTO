@@ -1,0 +1,12 @@
+@import url('https://fonts.googleapis.com/css2?family=Public+Sans:wght@300;400;700;800&family=DM+Serif+Display&display=swap');
+
+:root {
+  --verde:      #1ED760;
+  --azul:       #2941AB;
+  --escuro:     #0d0d0d;
+  --branco:     #ffffff;
+  --cinza:      #f4f4f4;
+  --max-width:  1170px;
+  --transition: 0.3s ease-in-out;
+  --radius:     6px;
+}
